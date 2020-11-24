@@ -1,8 +1,8 @@
-# 백시우
-+ **Position**: Full-Stack
-
 # 박종찬
 + **Position**: Back-end
+
+# 백시우
++ **Position**: Full-Stack
 
 # 이재훈
 + **Position**: Front-End

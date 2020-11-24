@@ -1,6 +1,6 @@
-# 생활
-+ 18시 이후 & 주말은 **자유 시간!**
-+ 화장실갈때 부담없이 그냥 가기
+# Life
++ 평일 **18시** 이후 & 주말은 **자유 시간!**
++ 자리 비울 때 부담 없이 그냥 가기
 
 # Daily
 + 매일 **배포**를 통해 클라이언트 - 서버 연결 확인하기
@@ -19,11 +19,11 @@
 
 # Variable
 + Camel Case
-+ 예) userInfo
++ 예) user**I**nfo
 
 # File & Class
 + Pascal Case
-+ 예) UserInfo
++ 예) **U**ser**I**nfo
 
 # Node & NPM Version
 ![](https://img.shields.io/badge/NODE-14.15.0-285943?style=flat-square&logo=node.js) 

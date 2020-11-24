@@ -14,7 +14,7 @@
 + 예) #2 로그인 구현했습니다.
 
 # Commit Message
-+ (목적에 맞게)Gitmoji 설명
++ (**목적에 맞게**)Gitmoji 설명
 + :lipstick: 로그인 화면 UI를 만들었습니다.
 
 # Variable

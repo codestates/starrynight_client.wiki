@@ -10,6 +10,7 @@
 + [ ] 회원탈퇴
 
 ## Advanced
++ [ ] Typescript Refactoring
 + [ ] 모임(그룹) 기능
 + [ ] '좋아요'한 사진 모아보기
 + [ ] 해시태그

@@ -11,7 +11,7 @@
 
 # Pull Request
 + #[Issue Number] 설명
-+ 예) #2 로그인 구현했습니다.
++ 예) #2 로그인 컴포넌트를 구현했습니다.
 
 # Commit Message
 + (**목적에 맞게**)Gitmoji 설명

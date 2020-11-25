@@ -1,6 +1,6 @@
 + **[Intro](https://github.com/codestates/starrynight_client/wiki)**
 + 팀
-  + **[Role](https://github.com/codestates/starrynight_client/wiki/Role)**
+  + **[Role & Work](https://github.com/codestates/starrynight_client/wiki/Role)**
   + **[Rule](https://github.com/codestates/starrynight_client/wiki/Rule)**
 + 기획
   + **[Requirements](https://github.com/codestates/starrynight_client/wiki/Requirements)**

@@ -6,3 +6,4 @@
   + **[Requirements](https://github.com/codestates/starrynight_client/wiki/Requirements)**
 + 기록
   + **[1 Week](https://github.com/codestates/starrynight_client/wiki/1%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EC%9D%98-%EA%B8%B0%EB%A1%9D)**
+  + **[2 Week](https://github.com/codestates/starrynight_client/wiki/2%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EC%9D%98-%EA%B8%B0%EB%A1%9D)**

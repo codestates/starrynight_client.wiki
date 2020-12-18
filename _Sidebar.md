@@ -4,6 +4,7 @@
   + **[Rule](https://github.com/codestates/starrynight_client/wiki/Rule)**
 + 기획
   + **[Requirements](https://github.com/codestates/starrynight_client/wiki/Requirements)**
+  + **[DB Schema](https://github.com/codestates/starrynight_client/wiki/DB-Schema)**
   + **[Flow Chart](https://github.com/codestates/starrynight_client/wiki/Flow-Chart)**
   + **[Server-Side Flow Chart](https://github.com/codestates/starrynight_client/wiki/Server-Side-Flow-Chart)**
 + 기록

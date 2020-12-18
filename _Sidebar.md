@@ -7,6 +7,7 @@
   + **[Requirements](https://github.com/codestates/starrynight_client/wiki/Requirements)**
   + **[DB Schema](https://github.com/codestates/starrynight_client/wiki/DB-Schema)**
   + **[Flow Chart](https://github.com/codestates/starrynight_client/wiki/Flow-Chart)**
+  + **[UI Prototype](https://github.com/codestates/starrynight_client/wiki/UI-Prototype)**
   + **[Server-Side Flow Chart](https://github.com/codestates/starrynight_client/wiki/Server-Side-Flow-Chart)**
 + 기록
   + **[1 Week](https://github.com/codestates/starrynight_client/wiki/1%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EC%9D%98-%EA%B8%B0%EB%A1%9D)**

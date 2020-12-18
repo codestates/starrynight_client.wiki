@@ -39,7 +39,7 @@
 </details>
 
 # 이재성
-[![](https://img.shields.io/badge/BACK_END-LEE_JAE_SEONG-EC7357?style=for-the-badge&logo=github)](https://github.com/jswj30)
+[![](https://img.shields.io/badge/FRONT_END-LEE_JAE_SUNG-EC7357?style=for-the-badge&logo=github)](https://github.com/jswj30)
 <details>
     <summary>Stack & Contributions</summary>
     <ul>

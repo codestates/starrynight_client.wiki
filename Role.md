@@ -24,7 +24,7 @@
           <li>[Landing Page] Intro 메세지 애니메이션 구현</li>
           <li>[Landing Page] 사용자가 웹 서비스의 정체성을 알 수 있는 컨셉과 CSS 구현</li>
           <li>[Landing Page] 관련 Section에 대한 UI / UX 관리</li>
-          <li>[Modal] 모달 윈도우를 이용한 회원가입 / 로그인 / 로그아웃 / 마이페이지 / 회원 탈퇴 기능 구현</li>
+          <li>[Modal] 모달 윈도우를 이용한 회원가입 / 로그인 / 로그아웃 / 마이페이지 / 회원 탈퇴 (그 외 각각의 하위 컴포넌트의 모달 포함) 기능 구현</li>
           <li>[Modal] 이중 모달 윈도우 상태 관리를 통해 모달이 중복해서 띄어지는 현상 방지 (부모-자식 컴포넌트 및 모달 State-Prop 컨트롤) </li>
           <li>[User Controller] 로그인 후 로그인 이탈 방지를 위한 Token 관리</li>
           <li>[User Controller] 소셜 로그인과 로컬 로그인을 구분, 마이페이지 상태 관리 분기</li>

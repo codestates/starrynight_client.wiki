@@ -36,11 +36,10 @@
           <li>[Mypage, UX] 클릭 이벤트와 State-Props 관리를 통해 마이페이지 정보 수정 후 즉각적인 렌더링이 되는 효과 구현</li>
           <li>[CSS] 전체 웹 서비스 CSS 디자인 구축</li>
         </ul>
- <li>Deploy & Debug</li>
+        <li>Deploy & Debug</li>
         <ul>
           <li>[Front] S3</li>
-</ul>
-
+        </ul>
       </ul>
     </ul>
 </details>

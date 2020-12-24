@@ -21,24 +21,35 @@
         </ul>
         <li>Front-End</li>
         <ul>
-          <li>[Landing Page] Intro 메세지 애니메이션 구현</li>
-          <li>[Landing Page] 사용자가 웹 서비스의 정체성을 알 수 있는 컨셉과 CSS 구현</li>
-          <li>[Landing Page] 관련 Section에 대한 UI / UX 관리</li>
-          <li>[Modal] 모달 윈도우를 이용한 회원가입 / 로그인 / 로그아웃 / 마이페이지 / 회원 탈퇴 (그 외 각각의 하위 컴포넌트의 모달 포함) 기능 구현</li>
-          <li>[Modal] 이중 모달 윈도우 상태 관리를 통해 모달이 중복해서 띄어지는 현상 방지 (부모-자식 컴포넌트 및 모달 State-Props 컨트롤) </li>
-          <li>[User Controller] 로그인 후 로그인 이탈 방지를 위한 Token 관리</li>
-          <li>[User Controller] 소셜 로그인과 로컬 로그인을 구분, 마이페이지 상태 관리 분기</li>
-          <li>[Sign Out] 로그아웃 후 로그인 이탈 및 쿠키 등 각종 유저 정보 초기화</li>
-          <li>[Sign Up, Mypage 프로필사진 설정] FormData를 이용한 프로필 사진 업로드 및 변경 기능</li>
-          <li>[Sign Up , Mypage UI/UX ] 프로필 사진 업로드 및 변경 전 프로필 사진 미리보기 기능</li>
-          <li>[UX, UI] 모달 윈도우를 이용한 회원가입 / 로그인 / 로그아웃 / 마이페이지 / 회원 탈퇴 UX/UI</li>
-          <li>[Mypage, UX] readAsDataURL 메소드를 이용한 사진에 대해 미리보기 구현</li>
-          <li>[Mypage, UX] 클릭 이벤트와 State-Props 관리를 통해 마이페이지 정보 수정 후 즉각적인 렌더링이 되는 효과 구현</li>
-          <li>[CSS] 전체 웹 서비스 CSS 디자인 구축</li>
+          <li>[Landing Page]</li>
+          <li> - Intro 메세지 애니메이션 구현</li>
+          <li> - 사용자가 웹 서비스의 정체성을 알 수 있는 컨셉과 CSS 구현</li>
+          <li> - 관련 Section에 대한 UI / UX 관리</li>
+          <li>[Modal]</li>
+          <li> - 모달 윈도우를 이용한 회원가입 / 로그인 / 로그아웃 / 마이페이지 / 회원 탈퇴 (그 외 각각의 하위 컴포넌트의 모달 포함) 기능 구현</li>
+          <li> - 이중 모달 윈도우 상태 관리를 통해 모달이 중복해서 띄어지는 현상 방지 (부모-자식 컴포넌트 및 모달 State-Props 컨트롤) </li>
+          <li>[User Controller]</li>
+          <li> - 로그인 후 로그인 이탈 방지를 위한 Token 관리</li>
+          <li> - 소셜 로그인과 로컬 로그인을 구분, 마이페이지 상태 관리 분기</li>
+          <li>[Sign Out]</li>
+          <li> - 로그아웃 후 로그인 이탈 및 쿠키 등 각종 유저 정보 초기화</li>
+          <li>[Sign Up, Mypage 프로필사진 설정]</li>
+          <li>- FormData를 이용한 프로필 사진 업로드 및 변경 기능</li>
+          <li>- 프로필 사진 업로드 및 변경 전 프로필 사진 미리보기 기능</li>
+          <li>- readAsDataURL 메소드를 이용한 사진에 대해 미리보기 구현</li>
+
+          <li>[UX, UI]</li>
+
+          <li>- 모달 윈도우를 이용한 회원가입 / 로그인 / 로그아웃 / 마이페이지 / 회원 탈퇴 UX/UI</li>
+          <li>- Mypage, UX: 클릭 이벤트와 State-Props 관리를 통해 마이페이지 정보 수정 후 즉각적인 렌더링이 되는 효과 구현</li>
+          <li>- 전체 웹 서비스 CSS 디자인 구축</li>
+          <li>- 사용자가 웹 서비스의 정체성을 알 수 있는 컨셉과 CSS 구현</li>
+          <li>- 관련 Section에 대한 UI / UX 관리</li>
         </ul>
         <li>Deploy & Debug</li>
         <ul>
-          <li>[Front] S3</li>
+          <li>[Front]AWS S3</li>
+          <li>AWS CloudFront</li>
         </ul>
       </ul>
     </ul>
